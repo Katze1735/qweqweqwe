@@ -4,5 +4,5 @@ pandas
 daytime
 pytz
 skyfield
-geopy
+geopy.geocoders
 timezonefinder
